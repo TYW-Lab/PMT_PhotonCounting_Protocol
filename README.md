@@ -9,17 +9,17 @@
 
 ## Dilution calculation
 
-1. Take $90\ \text{µL}$ of DI water as the base medium.
+1. Take $180\ \text{µL}$ of DI water as the base medium.
 2. The dye pool is prepared by mixing:
 
-- DI water solution: $V_{DI} = 90\ \text{µL}$
-- Fluorescein: $V_{fluo} = 10\ \text{µL}$
+- DI water solution: $V_{DI} = 180\ \text{µL}$
+- Fluorescein: $V_{fluo} = 20\ \text{µL}$
 
 3. The concentration of Fluorescein:
 
 $$
 \frac{C_{fluo} \times V_{fluo}}{V_{fluo}+ V_{DI}}
-= \frac{(50 \times 10^{-6}\ \text{mol}/\text{L}) \times (10\ \text{µL})}{(10+90)\ \text{µL}}
+= \frac{(50 \times 10^{-6}\ \text{mol}/\text{L}) \times (20\ \text{µL})}{(20+180)\ \text{µL}}
 = 5 \times 10^{-6}\ \text{mol}/\text{L}
 $$
 
@@ -41,7 +41,7 @@ $$
 
 **Additional items not labeled in the figure:**
 
-- <a id="eq-slide"></a>Microscope slide (e.g., [AmScope slide](https://amscope.com/products/bs-50p?_su_rec=dvzX1JygNKH83jx8M9-sJSabLn47ZUmB17fe-Sdp6B5Glkz5qs0SEmUuswS1bymGIfx1Dk5vWTNEyAlE8eN7o0e-K-hBfZ4XVl-l6425ZBBscnY0ho8R9RaV18beMmb6hYfxDUga2EmhT6hcMWZclyjs4E5CaxTYUGcjEDd-CJW8pBUX49gwDeVTyxUM7c4_ZV_YJDLk9do-tq2BQ2aLZk7ZUPCF-INT0tonFkUf3I8VdWFjUKswlMsW&_su_rec_id=e8dbe9ae-768f-407d-a4ff-80304caa7649-1781120714); $3"L\times 2.5"W\times1"H$)
+- <a id="eq-slide"></a>Cavity slides (e.g., [Sigma-Aldrich](https://www.sigmaaldrich.com/US/en/product/aldrich/br475505?utm_source=google&utm_medium=cpc&utm_campaign=21902440230&utm_content=&gad_source=1&gad_campaignid=21912835144&gbraid=0AAAAAD8kLQRrQGTgzXrYpvBU38fDy31ce&gclid=EAIaIQobChMImuKz3MfnjQMVT0xHAR0DkCTz); $L \times W\ 76\text{mm} \times 26\text{mm}, \text{thickness}\ 1.2\sim1.5 \text{mm}$)
 - <a id="eq-coverslip"></a>Coverslip (e.g., [Thorlabs CG15CH2](https://www.thorlabs.com/item/CG15CH2), #1.5 thickness, $22\ \text{mm} \times 22 \text{mm}$)
 - <a id="eq-swab"></a>Cotton swab (e.g., [VWR International 10806-000-PK](https://www.labdepotinc.com/p-64-cotton-tipped-wooden-applicators?utm_term=&utm_campaign=Performance+Max+-+AGT&utm_source=adwords&utm_medium=ppc&hsa_acc=5326096552&hsa_cam=15278638752&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa))
 - <a id="eq-polish"></a>Nail polish (e.g., [Sally Hansen](https://www.amazon.com/Sally-Hansen-Advanced-Nails-Fluid/dp/B0046MLZLG?th=1))
@@ -54,18 +54,16 @@ $$
 3. <a id="eq-PMTpower"></a>PMT power supply (e.g., [Hamamatsu C8137-02](https://shop.hamamatsu.com/products/power-supply-c8137-02))
 4. <a id="eq-preampower"></a>Preamplifier power supply (e.g., [Keysight E3631A](https://www.keysight.com/us/en/product/E3631A/80w-triple-output-power-supply-6v-5a--25v-1a.html))
 
-**Additional items not labeled in the figure:**
-- <a id="eq-osc"></a>Oscilloscope (e.g., [Rigol DHO4404](https://www.digikey.com/en/products/detail/rigol-technologies/DHO4404/17801279))
 ---
 
 ## Dye pool sample preparation
 - Retrieve two [microcentrifuge tubes](#eq-tubes) from the cabinet and place them into the [tube rack](#eq-rack). Dispense approximately $1\ \text{mL}$ of [DI water](#eq-di) from the wash bottle into a tube. 
 
-- Using the pipettes from the pipette stand, pipette $10\ \text{µL}$ of fluorescein with a [2–20 µL pipette](#eq-pipettes) and $90\ \text{µL}$ of DI water with a [20–200 µL pipette](#eq-pipettes) into the same tube. Dispose of the pipette tips into the [sharps container](#eq-sharpcontainer).
+- Using the pipettes from the pipette stand, pipette $20\ \text{µL}$ of fluorescein with a [2–20 µL pipette](#eq-pipettes) and $180\ \text{µL}$ of DI water with a [20–200 µL pipette](#eq-pipettes) into the same tube. Dispose of the pipette tips into the [sharps container](#eq-sharpcontainer).
 
 - Turn on the [mini vortexer](#eq-vortexer) and set the speed to $1400\ \text{rpm}$. Place the tube on the vortexer and mix thoroughly (approximately $40$ second). 
 
-- Using a $2\sim20\ \text{µL}$ pipette, pipette $20\ \text{µL}$ of the mixture and dispense it into the [slide](#eq-slide).
+- Using a [20–200 µL pipette](#eq-pipettes), pipette $120\ \text{µL}$ of the mixture and dispense it into the [slide](#eq-slide).
 
 - Slowly lower the [coverslip](#eq-coverslip) from the side so that it gently covers the sample on the slide and avoid pressing down forcefully to reduce bubble formation.
 
@@ -83,13 +81,11 @@ $$
   > ⚠️ **PMT protection:** Keep the room as dark as possible before turning on the PMT. Exposure to bright ambient light while the PMT is powered can produce excessive photocurrents and may permanently damage the detector. Ensure that all external light sources are eliminated before enabling the PMT.
 1. **PMT Setup and Initialization**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Before measurements can be performed, the PMT and its associated electronics must be properly connected and powered. The PMT output is first amplified by a preamplifier and then sent to a data acquisition device. In the example described below, an oscilloscope is used for signal monitoring and acquisition. (Throughout the setup procedure, ensure that the PMT remains covered to prevent exposure to ambient light.)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Before measurements can be performed, the PMT and its associated electronics must be properly connected and powered. The PMT output is first amplified by a preamplifier and then sent to a data acquisition card (DAQ). Throughout the setup procedure, ensure that the PMT remains covered to prevent exposure to ambient light.
 
-- Turn on the preamplifier power supply and adjust the $+25\ V$ and $-25\ V$ output channels to $+5\ V$ and $−5\ V$, respectively. Connect the power input of the preamplifier to the power supply, the preamplifier output to the oscilloscope, and the PMT output to the preamplifier input. Verify all connections before proceeding.
+- Turn on the preamplifier power supply and adjust the $+25\ V$ and $-25\ V$ output channels to $+5\ V$ and $−5\ V$, respectively. Connect the power input of the preamplifier to the power supply, the preamplifier output to the DAQ, and the PMT output to the preamplifier input. Verify all connections before proceeding.
 
-- Turn on the oscilloscope and connect it to the local area network (LAN) for remote communication and data acquisition. Set the memory depth to $10\ \text{Mpts}$. Set the horizontal time scale to $100.00\ \text{ms/div}$ and verify that the resulting sampling rate is $10\ \text{MSa/s}$.
-
-- Connect the PMT to its power supply. Turn on both the PMT power supply and the photosensor. Gradually increase the PMT control voltage while monitoring the oscilloscope output until clear negative pulses become visible. Increase the PMT control voltage until single-photon pulses are clearly resolved above the electronic noise floor. Record this value as the PMT operating voltage, denoted by $V_{PMT}$, which will be used for all subsequent measurements. 
+- Connect the PMT to its power supply. Turn on both the PMT power supply and the photosensor. Gradually increase the PMT control voltage while monitoring the DAQ output until clear negative pulses become visible. Increase the PMT control voltage until single-photon pulses are clearly resolved above the electronic noise floor. Record this value as the PMT operating voltage, denoted by $V_{PMT}$ (typically $0.7-0.8 V$), which will be used for all subsequent measurements. 
 
 - The appearance of these pulses indicates that the detector, electronics, and power connections are functioning properly. Once proper operation has been verified, reduce the PMT control voltage back to $0\ \text{V}$ before proceeding.
 
@@ -113,11 +109,11 @@ $$
 
 - Keep the room as dark as possible before removing the PMT cover and increasing the PMT control voltage. Carefully examine if there are any external light sources that can leak into the detector. Adjust the PMT control voltage to $V_{PMT}$. After powering on the PMT, allow $15\sim30$ minutes for the detector to stabilize before collecting data.
 
-- Set the laser power after the objective to a relatively low power, normally $1\sim2$ mW, but this depends heavily on the system. Turn on laser scanning mirrors and begin streaming data. Gradually move the objective lens away from the sample at a fixed step size of typically $10\sim20\ \text{µm}$ until a noticeable increase in the photon count rate is observed.
+- Set the laser power after the objective to a relatively low power, normally $0.5\sim1.5$ mW, but this depends heavily on the system. Turn on laser scanning mirrors and begin streaming images. Gradually move the objective lens away from the sample at a fixed step size of typically $10\sim20\ \text{µm}$ until fluorescence signal is first observed.
 
-- Continue to bring the objective lens away from the sample until the photon count rate decreases abruptly; this marks the location of a sample surface. If possible, reset the z-coordinate of the sample surface to $0$; otherwise, note down its coordinate. Regardless of the numerical value, the sample surface is denoted as $z_0$. 
+- Continue to bring the objective lens away from the sample until the dye pool images disappear abruptly; this marks the location of a sample surface. If possible, reset the z-coordinate of the sample surface to $0$; otherwise, note down its coordinate. Regardless of the numerical value, the sample surface is denoted as $z_0$. 
 
-- Stop mirror scanning and dwell the focus within the dye pool. Move the objective toward the sample until the focal point is located at least $10\ \text{µm}$ below $z_0$. Ensure that he focal volume remains fully immersed in the dye pool and does not intersect the coverslip interface.
+- Stop mirror scanning and dwell the focus within the dye pool. Move the objective toward the sample until the focal point is located at least $30\ \text{µm}$ below $z_0$. Ensure that the focal volume remains fully immersed in the dye pool and does not intersect the coverslip interface.
 
 4. **Verification of the Power Scaling of Multi-photon Excitation**
 
@@ -133,19 +129,19 @@ $$
 
 - One can choose to take these background at any point during the experiment. Sometimes it is preferred to take them at both the beginning and the end of the image experiment to verify that the background stayed constant throughout the experiment session.
 
-- After all measurements have been completed, reduce the PMT control voltage to $0\ \text{V}$ and acquire several PMT output traces under the same acquisition settings. These recordings can be used to estimate the noise level and establish an appropriate threshold for photon counting during data analysis. 
+- After all measurements have been completed, reduce the PMT control voltage to $0.3\ \text{V}$ and acquire several PMT output traces under the same acquisition settings. These recordings can be used to estimate the noise level and establish an appropriate threshold for photon counting during data analysis. 
 
 - Once the noise measurements have been collected, turn off the PMT power supply and the preamplifier power supply, and replace the protective cover on the PMT.
 
 ---
 
-## Data processing ([Example](https://github.com/TYW-Lab/PMT_PhotonCounting_Protocol/blob/main/PMT_calibration/20260609_PMT_2Pverification/ND1.5/data_analysis.ipynb))
+## Data processing 
 
 <a id="photoncount"></a>
 
-1. **Photon Count Estimation** 
+1. **Photon Count Estimation** ([Example](https://github.com/TYW-Lab/PMT_PhotonCounting_Protocol/blob/main/20260714_test_newmicroscope/P%3D0.497mw/DAQ_data_analysis.ipynb))
 
-- Use the PMT waveforms acquired at a PMT control voltage of 0 V as the noise reference dataset. For each noise waveform, determine the largest absolute voltage excursion. Select the largest value observed across all noise waveforms as the noise reference level $V_{\text{noise}}=\max\left(|V_{\text{noise data}}|\right)$. 
+- Use the PMT waveforms acquired at a PMT control voltage of $0.3\ \text{V}$ as the noise reference dataset. For each noise waveform, determine the largest absolute voltage excursion. Select the largest value observed across all noise waveforms as the noise reference level $V_{\text{noise}}=\max\left(|V_{\text{noise data}}|\right)$. 
 
 - Using the PMT waveforms acquired during fluorescence measurements, identify all local minima using a peak-finding algorithm. Combine the minima from all measurement waveforms and generate a pulse-height histogram. The pulse-height histogram typically contains two overlapping populations: electronic noise and photon-induced PMT pulses. The local valley between these populations provides a natural boundary for separating noise fluctuations from photon events. An example of minima pulse-height historgram is shown in the figure below. 
 
@@ -157,7 +153,7 @@ $$
 
 - If desired, a more conservative threshold may be defined as $V_{\text{th,strict}}=V_{\text{th}} - 5\sigma$, where $\sigma$ is the standard deviation of the measured PMT signal.
 
-2. **Determination of the Power Scaling of Multi-photon Excitation**
+2. **Determination of the Power Scaling of Multi-photon Excitation** ([Example](https://github.com/TYW-Lab/PMT_PhotonCounting_Protocol/blob/main/20260714_test_newmicroscope/summary.ipynb))
 
 - For each excitation power setting, estimate the photon count rate from the PMT waveform using the [photon-counting procedure](#photoncount) described above.
 
