@@ -3,9 +3,8 @@ Number of files,100
 Total signal samples,350000000
 Signal mean,-0.0007379610960637998
 Signal std,0.014635909535916104
-Number of minima,31517563
-Threshold (V),-0.124
-Minimum photon count,9842
-Maximum photon count,10325
-Mean photon count,10090.94
-Std photon count,106.83864656574417
+Threshold (V),-0.03448973018439629
+Minimum photon count,14681
+Maximum photon count,15303
+Mean photon count,15030.36
+Std photon count,136.10088317127116
