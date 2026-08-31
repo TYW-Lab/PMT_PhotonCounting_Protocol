@@ -85,7 +85,7 @@ $$
 
 - Turn on the preamplifier power supply and adjust the $+25\ V$ and $-25\ V$ output channels to $+5\ V$ and $−5\ V$, respectively. Connect the power input of the preamplifier to the power supply, the preamplifier output to the DAQ, and the PMT output to the preamplifier input. Verify all connections before proceeding.
 
-- Connect the PMT to its power supply. Turn on both the PMT power supply and the photosensor. Gradually increase the PMT control voltage while monitoring the DAQ output until clear negative pulses become visible. Increase the PMT control voltage until single-photon pulses are clearly resolved above the electronic noise floor. Record this value as the PMT operating voltage, denoted by $V_{PMT}$ (typically $0.7-0.8 V$), which will be used for all subsequent measurements. 
+- Connect the PMT to its power supply. Turn on both the PMT power supply and the photosensor. Gradually increase the PMT control voltage while monitoring the DAQ output until clear negative pulses become visible. Increase the PMT control voltage until single-photon pulses are clearly resolved above the electronic noise floor. Record this value as the PMT operating voltage, denoted by $V_{PMT}$ (typically $0.7-0.8 V$, corresponding to a PMT gain of approximately $10^6$), which will be used for all subsequent measurements. 
 
 - The appearance of these pulses indicates that the detector, electronics, and power connections are functioning properly. Once proper operation has been verified, reduce the PMT control voltage back to $0\ \text{V}$ before proceeding.
 
