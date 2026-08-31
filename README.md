@@ -85,7 +85,7 @@ $$
 
 - Turn on the preamplifier power supply and adjust the $+25\ V$ and $-25\ V$ output channels to $+5\ V$ and $−5\ V$, respectively. Connect the power input of the preamplifier to the power supply, the preamplifier output to the DAQ, and the PMT output to the preamplifier input. Verify all connections before proceeding.
 
-- Connect the PMT to its power supply. Turn on both the PMT power supply and the photosensor. Gradually increase the PMT control voltage while monitoring the DAQ output until clear negative pulses become visible. Increase the PMT control voltage until single-photon pulses are clearly resolved above the electronic noise floor. Record this value as the PMT operating voltage, denoted by $V_{PMT}$ (typically $0.7-0.8 V$, corresponding to a PMT gain of approximately $10^6$), which will be used for all subsequent measurements. 
+- Connect the PMT to its power supply. Turn on both the PMT power supply and the photosensor. Gradually increase the PMT gain while monitoring the dark count, and stop when the dark count begins to increase significantly. Record the corresponding PMT control voltage as $V_{PMT}$ (typically corresponding to a gain of approximately 10^6), which will be used for all subsequent measurements. A properly cooled, high-quality PMT should have a dark count of 10–1,000 counts per second, depending on the PMT cathode type and size.
 
 - The appearance of these pulses indicates that the detector, electronics, and power connections are functioning properly. Once proper operation has been verified, reduce the PMT control voltage back to $0\ \text{V}$ before proceeding.
 
@@ -129,7 +129,7 @@ $$
 
 - One can choose to take these background at any point during the experiment. Sometimes it is preferred to take them at both the beginning and the end of the image experiment to verify that the background stayed constant throughout the experiment session.
 
-- After all measurements have been completed, reduce the PMT control voltage to $0.3\ \text{V}$ and acquire several PMT output traces under the same acquisition settings. These recordings can be used to estimate the noise level and establish an appropriate threshold for photon counting during data analysis. 
+- After all measurements have been completed, reduce the PMT control voltage to the low gain region (typically $0.3\ \text{V}$) and acquire several PMT output traces under the same acquisition settings. These recordings can be used to estimate the noise level and establish an appropriate threshold for photon counting during data analysis. 
 
 - Once the noise measurements have been collected, turn off the PMT power supply and the preamplifier power supply, and replace the protective cover on the PMT.
 
@@ -143,9 +143,7 @@ $$
 
 - Use the PMT waveforms acquired at a PMT control voltage of $0.3\ \text{V}$ as the noise reference dataset. For each noise waveform, determine the largest absolute voltage excursion. Select the largest value observed across all noise waveforms as the noise reference level $V_{\text{noise}}=\max\left(|V_{\text{noise data}}|\right)$. 
 
-- Using the PMT waveforms acquired during fluorescence measurements, identify all local minima using a peak-finding algorithm. Combine the minima from all measurement waveforms and generate a pulse-height histogram. The pulse-height histogram typically contains two overlapping populations: electronic noise and photon-induced PMT pulses. The local valley between these populations provides a natural boundary for separating noise fluctuations from photon events. An example of minima pulse-height historgram is shown in the figure below. 
-
-![minima](images/minima.png)
+- Using the PMT waveforms acquired during fluorescence measurements, identify all local minima using a peak-finding algorithm. Combine the minima from all measurement waveforms and generate a pulse-height histogram. The pulse-height histogram typically contains two overlapping populations: electronic noise and photon-induced PMT pulses. The local valley between these populations provides a natural boundary for separating noise fluctuations from photon events. 
 
 - Search for local valleys in the pulse-height histogram. Among all valleys satisfying $V_{\text{valley}} < V_{\text{noise}}$. Select the valley closest to the noise reference (i.e., the largest valley voltage) as the photon-counting threshold $V_{\text{th}}=\max \left(V_{\text{valley}}\mid V_{\text{valley}} < V_{\text{noise}} \right)$. 
 
