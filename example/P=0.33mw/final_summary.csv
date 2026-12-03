@@ -1,0 +1,10 @@
+Metric,Value
+Number of files,100
+Total signal samples,350000000
+Signal mean,-0.0010588014816080642
+Signal std,0.008787747878274839
+Threshold (V),-0.02449074353653497
+Minimum photon count,4557
+Maximum photon count,5039
+Mean photon count,4792.62
+Std photon count,86.64499754746376

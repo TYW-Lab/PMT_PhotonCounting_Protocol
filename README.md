@@ -85,7 +85,7 @@ $$
 
 - Turn on the preamplifier power supply and adjust the $+25\ V$ and $-25\ V$ output channels to $+5\ V$ and $−5\ V$, respectively. Connect the power input of the preamplifier to the power supply, the preamplifier output to the DAQ, and the PMT output to the preamplifier input. Verify all connections before proceeding.
 
-- Connect the PMT to its power supply. Turn on both the PMT power supply and the photosensor. Gradually increase the PMT gain while monitoring the dark count, and stop when the dark count begins to increase significantly. Record the corresponding PMT control voltage as $V_{PMT}$ (typically corresponding to a gain of approximately 10^6), which will be used for all subsequent measurements. A properly cooled, high-quality PMT should have a dark count of 10–1,000 counts per second, depending on the PMT cathode type and size.
+- Connect the PMT to its power supply. Turn on both the PMT power supply and the photosensor. Gradually increase the PMT gain while monitoring the dark count, and stop when the dark count begins to increase significantly. Record the corresponding PMT control voltage as $V_{PMT}$ (typically corresponding to a gain of approximately 10^6), which will be used for all subsequent measurements. A properly cooled, high-quality PMT should have a dark count of 30 counts per second, depending on the PMT cathode type and size.
 
 - The appearance of these pulses indicates that the detector, electronics, and power connections are functioning properly. Once proper operation has been verified, reduce the PMT control voltage back to $0\ \text{V}$ before proceeding.
 
@@ -121,7 +121,7 @@ $$
 
 - Keep the laser running without mirror scanning and acquire several PMT output traces at a known excitation power. Record the excitation power, then increase it by a factor of two and repeat the acquisition without moving the sample or modifying any imaging settings.
 
-- Determine the total number of detected photons for each acquisition (the [photon-counting procedure](#photoncount) is described in the Data Analysis section below). For two-photon excitation (2PE), verify that the photon count obtained at the higher excitation power is approximately $4×$ that obtained at the lower excitation power, while for (three-photon excitation) 3PE it should be approximately $8×$. If the expected scaling is not observed, reduce the excitation power and repeat the two acquisition steps above until the appropriate nonlinear scaling is achieved. If the photon count remains too low to reliably verify the scaling relationship, the noise level and signal collection efficiency of the system should be investigated.
+- Determine the total number of detected photons for each acquisition (the [photon count estimation procedure](#photoncount) is described in the Data Analysis section below). For two-photon excitation (2PE), verify that the photon count obtained at the higher excitation power is approximately $4×$ that obtained at the lower excitation power, while for three-photon excitation (3PE) it should be approximately $8×$. If the expected scaling is not observed, reduce the excitation power and repeat the two acquisition steps above until the appropriate nonlinear scaling is achieved. If the photon count remains too low to reliably verify the scaling relationship, the noise level and signal collection efficiency of the system should be investigated.
 
 5. **Background Measurement**
 
@@ -139,7 +139,7 @@ $$
 
 <a id="photoncount"></a>
 
-1. **Photon Count Estimation** ([Example](https://github.com/TYW-Lab/PMT_PhotonCounting_Protocol/blob/main/20260714_test_newmicroscope/P%3D0.497mw/DAQ_data_analysis.ipynb))
+1. **Photon Count Estimation** ([Example](example/P=1mw/DAQ_data_analysis.ipynb))
 
 - Use the PMT waveforms acquired at a PMT control voltage of $0.3\ \text{V}$ as the noise reference dataset. For each noise waveform, determine the largest absolute voltage excursion. Select the largest value observed across all noise waveforms as the noise reference level $V_{\text{noise}}=\max\left(|V_{\text{noise data}}|\right)$. 
 
@@ -151,9 +151,9 @@ $$
 
 - If desired, a more conservative threshold may be defined as $V_{\text{th,strict}}=V_{\text{th}} - 5\sigma$, where $\sigma$ is the standard deviation of the measured PMT signal.
 
-2. **Determination of the Power Scaling of Multi-photon Excitation** ([Example](https://github.com/TYW-Lab/PMT_PhotonCounting_Protocol/blob/main/20260714_test_newmicroscope/summary.ipynb))
+2. **Determination of the Power Scaling of Multi-photon Excitation** ([Example](example/summary.ipynb))
 
-- For each excitation power setting, estimate the photon count rate from the PMT waveform using the [photon-counting procedure](#photoncount) described above.
+- For each excitation power setting, estimate the photon count rate from the PMT waveform using the [photon count estimation procedure](#photoncount) described above.
 
 - Apply the same analysis to the corresponding background measurement to obtain the background photon count rate.
 
